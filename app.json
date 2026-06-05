@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "weather-app",
+    "slug": "weather-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Images/androidIcon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/Images/androidIcon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/Images/androidIcon.png",
+        "backgroundColor": "#E8E0D8"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.venangel.weatherapp"
+    },
+    "web": {
+      "favicon": "./assets/Images/webIcon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "330e0015-336c-45e4-847b-7f90b6f2c048"
+      }
+    }
+  }
+}
